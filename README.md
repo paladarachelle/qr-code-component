@@ -20,16 +20,17 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution]()
-- Live Site URL: [Live Demo]()
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/responsive-qr-code-component-69VsUMrlJ9)
+- Live Site URL: [Live Demo](https://qr-code-component-eta-jade.vercel.app/)
 
 ## My process
 
 ### Built with
 
 - Semantic HTML5 markup
+- CSS custom properties
 - Modular CSS class selectors
-- CSS Grid and Flexbox
+- CSS Flexbox
 - Google Fonts ([Outfit](https://google.com))
 
 ### What I learned
