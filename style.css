@@ -1,3 +1,10 @@
+:root {
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-900: hsl(218, 44%, 22%);
+}
+
 *,
 ::before,
 ::after {
@@ -8,8 +15,8 @@
 
 body {
   font-family: "Outfit", sans-serif;
-  font-size: 15px;
-  background-color: #d5e1ef;
+  font-size: 1em;
+  background-color: var(--slate-300);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -19,11 +26,11 @@ body {
 }
 
 .card {
-  background-color: white;
+  background-color: var(--white);
   width: 320px;
   height: 499px;
   padding: 16px 16px 30px 16px;
-  margin-top: 35px;
+  margin-block-start: 35px;
   border-radius: 20px;
   text-align: center;
 }
@@ -40,15 +47,15 @@ body {
 }
 
 .card-title {
-  font-size: 22px;
+  font-size: 1.41rem;
   font-weight: 700;
   line-height: 1.2;
-  color: #1f314f;
+  color: var(--slate-900);
   padding-bottom: 16px;
 }
 
 .card-description {
-  color: #68778d;
+  color: var(--slate-500);
   line-height: 1.4;
   letter-spacing: 0.2px;
 }
