@@ -42,16 +42,12 @@ body {
   border-radius: 10px;
 }
 
-.card-content {
-  padding: 16px;
-}
-
 .card-title {
   font-size: 1.41rem;
   font-weight: 700;
   line-height: 1.2;
   color: var(--slate-900);
-  padding-bottom: 16px;
+  padding: 16px;
 }
 
 .card-description {
